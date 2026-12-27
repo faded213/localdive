@@ -1,0 +1,5 @@
+# Direct runtime dependencies; versions from the Windows source baseline.
+httpx==0.29.0
+pillow==13.0.0
+PySide6-Essentials==6.12.1
+pywin32==312; sys_platform == "win32"
